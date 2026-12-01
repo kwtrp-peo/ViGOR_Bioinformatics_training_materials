@@ -11,11 +11,14 @@ This module introduces participants to bioinformatics, its applications in genom
 - `data/` – Practical datasets
 - `scripts/` – Commands and supporting scripts
 - `environment/` – Software environment configuration
-- `references/` – Further reading and documentation
 
 ## Trainers
 
-To be updated by the module trainers.
+| Names      | Email         | 
+| ------------- |:-------------:|
+| Richard Nyamota | RNyamota@kemri-wellcome.org |
+| Sammy Nyonges    | SNyongesa@kemri-wellcome.org     |
+| Dorcus Okanda | DOkanda@kemri-wellcome.org |
 
 ## Practical instructions
 
