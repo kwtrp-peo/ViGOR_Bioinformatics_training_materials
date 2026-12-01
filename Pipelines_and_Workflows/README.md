@@ -3,20 +3,20 @@
 
 ## Module overview
 
-This module introduces participants designing reproducible bioinformatics pipelines and workflows.
+This module introduces participants to designing reproducible bioinformatics pipelines and workflows using nextflow.
 
 ## Training resources
 
 - `slides/` – Training presentations
-- `data/` – Practical datasets
-- `scripts/` – Commands and supporting scripts
-- `environment/` – Software environment configuration
-- `references/` – Further reading and documentation
 
 ## Trainers
 
-To be updated by the module trainers.
+| Names      | Email         | 
+| ------------- |:-------------:|
+| Adolf Oyesigye Mukama   | AMukama@kemri-wellcome.org |
+| Samuel Odoyo    | SOdoyo@kemri-wellcome.org     |
+ 
 
 ## Practical instructions
 
-Refer to the individual resource folders for training materials and practical exercises.
+Practical sessions for this course are hosted here : [github](https://github.com/adolfmukama/ENEZA_Cohort3_Nextflow_Training​)
