@@ -20,3 +20,8 @@ This module introduces participants to designing reproducible bioinformatics pip
 ## Practical instructions
 
 Practical sessions for this course are hosted here : [github](https://github.com/adolfmukama/ENEZA_Cohort3_Nextflow_Training​)
+
+
+
+
+
