@@ -11,7 +11,11 @@ This module introduces participants to metagenomics data analysis, its applicati
 
 ## Trainers
 
-To be updated by the module trainers.
+| Names      | Email         | 
+| ------------- |:-------------:|
+| Richard Nyamota | RNyamota@kemri-wellcome.org |
+| Sammy Nyongesa    | SNyongesa@kemri-wellcome.org     |
+| Dorcas Okanda     | DOkanda@kemri-wellcome.org     |
 
 # Setup and Analysis
 
