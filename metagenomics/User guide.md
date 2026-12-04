@@ -29,7 +29,7 @@ git sparse-checkout set metagenomics
 
 This downloads only the `metagenomics` folder (and the files at the top level of the repository).
 
-Check that it arrived, then move into it:
+Confirm the metagenomics directory was downloaded successfully, then move into it:
 
 ```bash
 ls -lah metagenomics
@@ -46,7 +46,7 @@ This is your **project folder**:
 
 Choose **one** option.
 
-### Option A: Use the shared copy (no download)
+### Option A: Use the shared copy within the HPC (no download)
 
 The database is in the shared databases directory:
 
