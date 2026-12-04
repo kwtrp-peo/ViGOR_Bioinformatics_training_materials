@@ -21,4 +21,4 @@ mamba env create -f envs/metagenomics.yml
 
 # Tell the user what to do next
 echo "Done! Now type this to start using it:"
-echo "    mamba activate metagenomics
+echo "    mamba activate metagenomics"
