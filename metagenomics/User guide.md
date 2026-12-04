@@ -1,4 +1,19 @@
-# Metagenomics Training: Setup and Analysis
+# Metagenomics Analysis
+
+## Module overview
+
+This module introduces participants to metagenomics data analysis, its applications in genomics and infectious disease surveillance, and the computational skills required for genomic data analysis.
+
+## Training resources
+- `data/` – Practical datasets
+- `scripts/` – Commands and supporting scripts
+- `envs/` – Software environment configuration
+
+## Trainers
+
+To be updated by the module trainers.
+
+# Setup and Analysis
 
 Follow the steps in order. All commands are typed in the server terminal.
 
