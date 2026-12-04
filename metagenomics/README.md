@@ -15,4 +15,4 @@ To be updated by the module trainers.
 
 ## Practical instructions
 
-Refer to the individual resource folders for training materials and practical exercises.
+Refer to the user guider
