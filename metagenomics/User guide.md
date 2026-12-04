@@ -1,0 +1,129 @@
+# Metagenomics Training: Setup and Analysis
+
+Follow the steps in order. All commands are typed in the server terminal.
+
+## Before you start
+
+You need:
+
+- A login to the server
+- `git` and Miniforge (which provides `mamba` and `conda`)
+
+## Step 1: Download the training materials
+
+Log in to the server, then run:
+
+```bash
+pwd
+
+ls -lah
+```
+
+Download the training materials from GitHub into your home directory:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
+cd ViGOR_Bioinformatics_training_materials
+git sparse-checkout set metagenomics
+```
+
+This downloads only the `metagenomics` folder (and the files at the top level of the repository).
+
+Check that it arrived, then move into it:
+
+```bash
+ls -lah metagenomics
+cd metagenomics
+```
+
+This is your **project folder**:
+
+```text
+~/ViGOR_Bioinformatics_training_materials/metagenomics
+```
+
+## Step 2: Get the Kraken 2 database
+
+Choose **one** option.
+
+### Option A: Use the shared copy (no download)
+
+The database is in the shared databases directory:
+
+```bash
+ls -lah /path/to/shared/databases/minikraken
+```
+
+> Replace `/path/to/shared/databases/minikraken` with the provided path to access the database within the HPC.
+
+### Option B: Download your own copy
+
+Run these from the project folder:
+
+```bash
+cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
+mkdir -p databases/kraken2_standard_08_20261022
+cd databases/kraken2_standard_08_20261022
+wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20261022.tar.gz
+tar -xzf k2_standard_08_GB_20261022.tar.gz
+ls -lah
+cd ../..
+```
+
+You should see files ending in `.k2d` and `.kmer_distrib`.
+
+> **Important:** make sure the database path in the classification script points to the database you chose.
+
+## Step 3: Create the software environment
+
+You only need to create the environment once.
+
+```bash
+bash scripts/env_prep.sh
+```
+
+Then activate it. Do this **every time you log in**:
+
+```bash
+mamba activate metagenomics
+```
+
+If `mamba` does not work, use `conda activate metagenomics`.
+
+## Step 4: Update the Krona taxonomy database
+
+With the environment active, check that Krona is installed, then update it:
+
+```bash
+which ktImportText
+ktUpdateTaxonomy.sh
+```
+
+The first command should print a file path. The update may take a while.
+
+## Step 5: Check the tool versions
+
+```bash
+fastqc --version
+fastp --version
+kraken2 --version
+bracken -v
+multiqc --version
+```
+
+Write down the versions. You will need them when reporting your methods.
+
+## Step 6: Run the analysis
+
+Go to the project folder:
+
+```bash
+cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
+```
+
+Run the scripts in this order. Wait for the first to finish before starting the second.
+
+```bash
+bash scripts/data_prep.sh
+bash scripts/classify.sh
+```
