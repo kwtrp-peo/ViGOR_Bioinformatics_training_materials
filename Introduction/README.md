@@ -15,9 +15,9 @@ This module introduces participants to bioinformatics, its applications in genom
 
 ## Trainers
 
--Parceli Jepchichir  
--Purity Njenga  
--James Kimani  
+- Parceli Jepchichir  
+- Purity Njenga  
+- James Kimani  
 
 ## Practical instructions
 
