@@ -42,7 +42,13 @@ Download the training materials from GitHub into your home directory:
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
+```
+Navigate into the downloaded Git directoty
+```bash
 cd ViGOR_Bioinformatics_training_materials
+```
+ Select and download the metagenomics sub-directory
+```bash
 git sparse-checkout set metagenomics
 ```
 
