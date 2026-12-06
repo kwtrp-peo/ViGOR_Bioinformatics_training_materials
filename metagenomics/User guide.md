@@ -90,23 +90,24 @@ Run these from the project folder:
 ```bash
 cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
 ```
-
+make the directory in which you are going to download your compressed prebuilt reference databases
 
 ```bash
 mkdir -p databases/kraken2_standard_08_20261022
 ```
-
+Navigate into the directory
 ```bash
 cd databases/kraken2_standard_08_20261022
 ```
-
+Download the prebuilt reference database files
 ```bash
 wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20261022.tar.gz
 ```
-
+Unzip the compressed files
 ```bash
 tar -xzf k2_standard_08_GB_20261022.tar.gz
 ```
+List the contents of the decompressed files 
 
 ```bash
 ls -lah
