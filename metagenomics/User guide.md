@@ -41,7 +41,9 @@ ls -lah
 Download the training materials from GitHub into your home directory:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
+git -c http.curloptResolve="github.com:443:20.87.245.0" \
+clone --depth 1 --filter=blob:none --sparse \
+https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
 ```
 Navigate into the downloaded Git directoty
 ```bash
