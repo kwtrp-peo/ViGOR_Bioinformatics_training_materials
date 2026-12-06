@@ -89,18 +89,36 @@ Run these from the project folder:
 
 ```bash
 cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
+```
+
+
+```bash
 mkdir -p databases/kraken2_standard_08_20261022
+```
+
+```bash
 cd databases/kraken2_standard_08_20261022
+```
+
+```bash
 wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20261022.tar.gz
+```
+
+```bash
 tar -xzf k2_standard_08_GB_20261022.tar.gz
+```
+
+```bash
 ls -lah
-cd ../..
 ```
 
 You should see files ending in `.k2d` and `.kmer_distrib`.
 
 > **Important:** make sure the database path in the classification script points to the database you chose.
 
+```bash
+cd ../..
+```
 ## Step 3: Create the software environment
 
 You only need to create the environment once.
