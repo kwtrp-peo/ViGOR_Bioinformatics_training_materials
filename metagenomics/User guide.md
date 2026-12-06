@@ -103,6 +103,11 @@ You should see files ending in `.k2d` and `.kmer_distrib`.
 
 You only need to create the environment once.
 
+Check the available mamba or conda options and update the env_prep script appropriately
+```bash
+ ls ~/miniforge3/bin/mamba ~/miniconda3/bin/conda ~/mambaforge/bin/mamba 2>/dev/null
+```
+
 ```bash
 bash scripts/env_prep.sh
 ```
