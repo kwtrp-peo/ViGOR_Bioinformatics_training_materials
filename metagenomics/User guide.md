@@ -147,4 +147,51 @@ bash scripts/data_prep.sh
 ```bash
 bash scripts/classify.sh
 ```
+## Note
+If running the scripts from an account different from the vigor_trainees HPC account or your own PC, update the respective input path, output paths and the path to the respective reference kraken database
+
+For the dataprep.sh script update the paths below
+```bash
+# Settings
+INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
+OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc"
+```
+Settings
+INPUT="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
+OUTPUT="/path to your home directory/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc"
+
+
+For the classify.sh script update the paths below
+```bash
+# Settings
+INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc/trimmed"
+OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results"
+DATABASE="/home/vigor_trainees/minikraken2_v2_8GB_201904_UPDATE"
+```
+INPUT="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc/trimmed"
+OUTPUT="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results"
+DATABASE="/path to your home database/minikraken2_v2_8GB_201904_UPDATE"
+
+
+Also update the respective output path 
+```bash
+# Names for the output files
+    CLASSIFICATION="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/classifications/${SAMPLE}.kraken"
+    REPORT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/reports/${SAMPLE}.report"
+    ABUNDANCE="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/bracken/${SAMPLE}.bracken"
+    KRONA_INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona_input.tsv"
+    KRONA_CHART="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona.html"
+
+```
+
+
+Update the above lines to reflect the paths within your system
+    CLASSIFICATION="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/classifications/${SAMPLE}.kraken"
+    REPORT="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/reports/${SAMPLE}.report"
+    ABUNDANCE="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/bracken/${SAMPLE}.bracken"
+    KRONA_INPUT="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona_input.tsv"
+    KRONA_CHART="/path to your home directory/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona.html"
+
+
+
 
