@@ -93,7 +93,7 @@ If `mamba` does not work, use `conda activate metagenomics`.
 
 ## Step 3: Update the Krona taxonomy database
 
-With the environment active, check that Krona is installed, then update it:
+With the environment active, check that Krona is installed, then update it's taxonomy database
 
 ```bash
 which ktImportText
