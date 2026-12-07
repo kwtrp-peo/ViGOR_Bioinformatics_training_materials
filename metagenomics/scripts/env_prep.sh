@@ -5,7 +5,8 @@
 # into a new environment (a separate "toolbox" for this project).
 #
 # How to run it (from the main project folder):
-#   bash scripts/env_prep.sh
+#   bash scripts/env_prep.sh if running it on your local pc
+#   sbatch scripts/env_prep.sh if running the script on the hpc: This will submit the job via the slurm scheduler
 source ~/.bashrc
 
 # Stop immediately if any command fails
