@@ -23,6 +23,7 @@ cd "$(dirname "$0")/.."
 
 # Settings
 INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc/trimmed"
+OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results"
 DATABASE="/home/vigor_trainees/minikraken2_v2_8GB_201904_UPDATE"
 THREADS=8          # number of processor cores to use
 READ_LENGTH=150    # sequencing read length, used by Bracken
@@ -30,7 +31,7 @@ LEVEL="S"          # S = species
 THRESHOLD=0        # minimum reads a species needs before Bracken adjusts it
 
 # Create the output folders
-mkdir -p results/kraken2/classifications results/kraken2/reports results/bracken results/krona
+mkdir -p "$OUTPUT/kraken2/classifications" "$OUTPUT/kraken2/reports" "$OUTPUT/bracken" "$OUTPUT/results/krona"
 
 # Repeat the steps below for every forward (R1) file
 for R1 in "$INPUT"/*_R1.trimmed.fastq.gz
@@ -52,11 +53,11 @@ do
     fi
 
     # Names for the output files
-    CLASSIFICATION=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/classifications/${SAMPLE}.kraken
-    REPORT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/reports/${SAMPLE}.report
-    ABUNDANCE=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/bracken/${SAMPLE}.bracken
-    KRONA_INPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona_input.tsv
-    KRONA_CHART=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona.html
+    CLASSIFICATION="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/classifications/${SAMPLE}.kraken"
+    REPORT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/reports/${SAMPLE}.report"
+    ABUNDANCE="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/bracken/${SAMPLE}.bracken"
+    KRONA_INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona_input.tsv"
+    KRONA_CHART="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona.html"
 
     echo "Processing sample: $SAMPLE"
 
