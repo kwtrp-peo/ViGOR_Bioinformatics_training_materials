@@ -31,7 +31,7 @@ LEVEL="S"          # S = species
 THRESHOLD=0        # minimum reads a species needs before Bracken adjusts it
 
 # Create the output folders
-mkdir -p "$OUTPUT/kraken2/classifications" "$OUTPUT/kraken2/reports" "$OUTPUT/bracken" "$OUTPUT/results/krona"
+mkdir -p "$OUTPUT/kraken2/classifications" "$OUTPUT/kraken2/reports" "$OUTPUT/bracken" "$OUTPUT/krona"
 
 # Repeat the steps below for every forward (R1) file
 for R1 in "$INPUT"/*_R1.trimmed.fastq.gz
