@@ -69,58 +69,8 @@ This is your **project folder**:
 ~/ViGOR_Bioinformatics_training_materials/metagenomics
 ```
 
-## Step 2: Get the Kraken 2 database
-
-Choose **one** option.
-
-### Option A: Use the shared copy within the HPC (no download)
-
-The database is in the shared databases directory:
-
-```bash
-ls -lah /path/to/shared/databases/minikraken
 ```
-
-> Replace `/path/to/shared/databases/minikraken` with the provided path to access the database within the HPC.
-
-### Option B: Download your own copy
-
-Run these from the project folder:
-
-```bash
-cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
-```
-make the directory in which you are going to download your compressed prebuilt reference databases
-
-```bash
-mkdir -p databases/kraken2_standard_08_20261022
-```
-Navigate into the directory
-```bash
-cd databases/kraken2_standard_08_20261022
-```
-Download the prebuilt reference database files
-```bash
-wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20261022.tar.gz
-```
-Unzip the compressed files
-```bash
-tar -xzf k2_standard_08_GB_20261022.tar.gz
-```
-List the contents of the decompressed files 
-
-```bash
-ls -lah
-```
-
-You should see files ending in `.k2d` and `.kmer_distrib`.
-
-> **Important:** make sure the database path in the classification script points to the database you chose.
-
-```bash
-cd ../..
-```
-## Step 3: Create the software environment
+## Step 2: Create the software environment
 
 You only need to create the environment once.
 
@@ -141,15 +91,18 @@ mamba activate metagenomics
 
 If `mamba` does not work, use `conda activate metagenomics`.
 
-## Step 4: Update the Krona taxonomy database
+## Step 3: Update the Krona taxonomy database
 
 With the environment active, check that Krona is installed, then update it:
 
 ```bash
 which ktImportText
-ktUpdateTaxonomy.sh
 ```
 
+Run the command below to update the krona taxonomy database
+```bash
+ktUpdateTaxonomy.sh
+```
 The first command should print a file path. The update may take a while.
 
 ## Step 5: Check the tool versions
@@ -173,8 +126,25 @@ cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
 ```
 
 Run the scripts in this order. Wait for the first to finish before starting the second.
+For those running it on the hpc use the command
+
+
+This will perform data QC and trimming
+```bash
+sbatch scripts/data_prep.sh
+```
+This will perform taxonomic classification on the trimmed reads
+```bash
+sbatch scripts/classify.sh
+```
+
+For those running it on the hpc use the command
 
 ```bash
 bash scripts/data_prep.sh
+```
+
+```bash
 bash scripts/classify.sh
 ```
+
