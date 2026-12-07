@@ -22,8 +22,8 @@ set -e
 cd "$(dirname "$0")/.."
 
 # Settings
-INPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw
-OUTPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results
+INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
+OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results"
 THREADS=8    # number of processor cores to use
 
 # Create the output folders
