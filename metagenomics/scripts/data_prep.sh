@@ -23,7 +23,7 @@ cd "$(dirname "$0")/.."
 
 # Settings
 INPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
-OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results"
+OUTPUT="/home/vigor_trainees/$USER/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc"
 THREADS=8    # number of processor cores to use
 
 # Create the output folders
