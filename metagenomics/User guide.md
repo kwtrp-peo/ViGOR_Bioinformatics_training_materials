@@ -116,10 +116,20 @@ multiqc --version
 ```
 
 Write down the versions. You will need them when reporting your methods.
+## Step 6: Explore the data
+List the samples available 
+```bash
+ls -lsah data/raw/
+```
 
-## Step 6: Run the analysis
+You can check the number of reads in each file and their respective lengths
+```bash
+seqkit stats data/raw/*.fastq.gz
+```
 
-Go to the project folder:
+## Step 7: Run the analysis
+
+From the project folder:
 
 ```bash
 cd ~/ViGOR_Bioinformatics_training_materials/metagenomics
@@ -133,6 +143,13 @@ This will perform data QC and trimming
 ```bash
 sbatch scripts/data_prep.sh
 ```
+
+How many reads remain after filtering and trimming
+
+```bash
+seqkit stats data/raw/*.fastq.gz
+```
+
 This will perform taxonomic classification on the trimmed reads
 ```bash
 sbatch scripts/classify.sh
