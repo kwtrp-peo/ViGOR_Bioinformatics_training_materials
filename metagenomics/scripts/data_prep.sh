@@ -11,7 +11,9 @@
 # Quality control and trimming of paired-end reads
 # Tools: FastQC (checks quality) and fastp (trims and filters)
 # How to run (from the main project folder):
-#   bash scripts/data_prep.sh
+#   sbatch scripts/data_prep.sh
+source ~./bashrc
+mamba activate metagenomics
 
 # Stop immediately if any command fails
 set -e
@@ -20,8 +22,8 @@ set -e
 cd "$(dirname "$0")/.."
 
 # Settings
-INPUT="data/raw"
-OUTPUT="results/qc"
+INPUT="~/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
+OUTPUT="~/ViGOR_Bioinformatics_training_materials/metagenomics/results"
 THREADS=8    # number of processor cores to use
 
 # Create the output folders
