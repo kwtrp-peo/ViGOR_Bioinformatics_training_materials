@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 #SBATCH --job-name=vigor_test
 #SBATCH --partition=longrun
-#SBATCH --output=vigor_test_%j.out
-#SBATCH --error=vigor_test_%j.err
+#SBATCH --output=logs/vigor_test.out
+#SBATCH --error=logs/vigor_test.err
 #SBATCH --time=00:10:00
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
@@ -12,7 +12,7 @@
 # Tools: FastQC (checks quality) and fastp (trims and filters)
 # How to run (from the main project folder):
 #   sbatch scripts/data_prep.sh
-source ~./bashrc
+source ~/.bashrc
 mamba activate metagenomics
 
 # Stop immediately if any command fails
@@ -22,8 +22,8 @@ set -e
 cd "$(dirname "$0")/.."
 
 # Settings
-INPUT="~/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw"
-OUTPUT="~/ViGOR_Bioinformatics_training_materials/metagenomics/results"
+INPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/data/raw
+OUTPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results
 THREADS=8    # number of processor cores to use
 
 # Create the output folders
