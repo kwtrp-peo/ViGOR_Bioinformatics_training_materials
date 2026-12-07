@@ -12,8 +12,9 @@
 # Tools: Kraken 2 (classifies reads), Bracken (estimates abundance)
 #        and Krona (draws an interactive chart)
 # How to run (from the main project folder):
-#   bash scripts/taxonomy.sh
-
+#   sbatch scripts/taxonomy.sh
+source ~/.bashrc
+mamba activate metagenomics
 # Stop immediately if any command fails
 set -e
 
@@ -21,7 +22,7 @@ set -e
 cd "$(dirname "$0")/.."
 
 # Settings
-INPUT="results/qc/trimmed"
+INPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/qc/trimmed
 DATABASE="/home/vigor_trainees/minikraken2_v2_8GB_201904_UPDATE"
 THREADS=8          # number of processor cores to use
 READ_LENGTH=150    # sequencing read length, used by Bracken
@@ -51,11 +52,11 @@ do
     fi
 
     # Names for the output files
-    CLASSIFICATION="results/kraken2/classifications/${SAMPLE}.kraken"
-    REPORT="results/kraken2/reports/${SAMPLE}.report"
-    ABUNDANCE="results/bracken/${SAMPLE}.bracken"
-    KRONA_INPUT="results/krona/${SAMPLE}.krona_input.tsv"
-    KRONA_CHART="results/krona/${SAMPLE}.krona.html"
+    CLASSIFICATION=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/classifications/${SAMPLE}.kraken
+    REPORT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/kraken2/reports/${SAMPLE}.report
+    ABUNDANCE=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/bracken/${SAMPLE}.bracken
+    KRONA_INPUT=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona_input.tsv
+    KRONA_CHART=~/ViGOR_Bioinformatics_training_materials/metagenomics/results/krona/${SAMPLE}.krona.html
 
     echo "Processing sample: $SAMPLE"
 
