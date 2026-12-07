@@ -14,7 +14,7 @@ cd "$(dirname "$0")/.."
 
 # Settings
 INPUT="results/qc/trimmed"
-DATABASE="/home/groups/charles_agoti/database/minikraken2_v2_8GB_201904_UPDATE"
+DATABASE="/home/vigor_trainees/minikraken2_v2_8GB_201904_UPDATE"
 THREADS=8          # number of processor cores to use
 READ_LENGTH=150    # sequencing read length, used by Bracken
 LEVEL="S"          # S = species
