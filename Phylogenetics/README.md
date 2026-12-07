@@ -15,6 +15,7 @@ This module introduces participants to bioinformatics, its applications in genom
 
 ## Trainers
 
+- Sebastian Musundi
 - Parcelli Jepchirchir
 - Samuel Mwasya
 - Agnetor Kakungu
