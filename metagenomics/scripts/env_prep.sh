@@ -6,6 +6,7 @@
 #
 # How to run it (from the main project folder):
 #   bash scripts/env_prep.sh
+source ~/.bashrc
 
 # Stop immediately if any command fails
 set -e
