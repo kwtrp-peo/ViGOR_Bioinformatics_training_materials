@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=vigor_test
+#SBATCH --partition=longrun
+#SBATCH --output=vigor_test_%j.out
+#SBATCH --error=vigor_test_%j.err
+#SBATCH --time=00:10:00
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=20G
 
 # Quality control and trimming of paired-end reads
 # Tools: FastQC (checks quality) and fastp (trims and filters)
