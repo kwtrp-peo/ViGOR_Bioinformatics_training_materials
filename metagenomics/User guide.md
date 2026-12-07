@@ -155,7 +155,7 @@ This will perform taxonomic classification on the trimmed reads
 sbatch scripts/classify.sh
 ```
 
-For those running it on the hpc use the command
+For those running it on the local machine or PCs use the commands
 
 ```bash
 bash scripts/data_prep.sh
