@@ -69,12 +69,12 @@ This is your **project folder**:
 ~/ViGOR_Bioinformatics_training_materials/metagenomics
 ```
 
-```
 ## Step 2: Create the software environment
 
 You only need to create the environment once.
 
 Check the available mamba or conda options and update the env_prep script appropriately
+
 ```bash
  ls ~/miniforge3/bin/mamba ~/miniconda3/bin/conda ~/mambaforge/bin/mamba 2>/dev/null
 ```
