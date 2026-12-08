@@ -150,6 +150,19 @@ How many reads remain after filtering and trimming
 seqkit stats results/qc/trimmed/*.fastq.gz
 ```
 
+To generate a quick summmary of the phred scores
+```bash
+seqkit stats -a -T results/qc/trimmed/*.fastq.gz > results/qc/trimmed_stats.tsv
+```
+-a adds the extra columns, including Q20(%) and Q30(%), which are the percentage of bases at or above Phred 20 and 30.
+-T gives tab-separated output, which you can read into R.
+
+
+Quick overview of the object created in the command above
+```bash
+cat results/qc/trimmed_stats.tsv
+```
+
 This will perform taxonomic classification on the trimmed reads
 ```bash
 sbatch scripts/classify.sh
