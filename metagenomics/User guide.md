@@ -147,7 +147,7 @@ sbatch scripts/data_prep.sh
 How many reads remain after filtering and trimming
 
 ```bash
-seqkit stats data/raw/*.fastq.gz
+seqkit stats results/qc/trimmed/*.fastq.gz
 ```
 
 This will perform taxonomic classification on the trimmed reads
