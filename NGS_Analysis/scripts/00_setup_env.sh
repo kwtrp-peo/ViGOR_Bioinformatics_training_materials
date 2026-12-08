@@ -14,7 +14,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 if command -v mamba >/dev/null 2>&1; then CONDA=mamba; else CONDA=conda; fi
 echo ">> Creating environment with: $CONDA"
-"$CONDA" env create -f "$ROOT/env/ebola-training.yml"
+"$CONDA" env create -f "$ROOT/environment/ebola_training.yaml"
 
 echo
 echo ">> Done. Activate it with:"
