@@ -155,6 +155,7 @@ To generate a quick summmary of the phred scores
 seqkit stats -a -T results/qc/trimmed/*.fastq.gz > results/qc/trimmed_stats.tsv
 ```
 -a adds the extra columns, including Q20(%) and Q30(%), which are the percentage of bases at or above Phred 20 and 30.
+
 -T gives tab-separated output, which you can read into R.
 
 
