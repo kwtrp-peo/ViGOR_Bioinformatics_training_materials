@@ -1,0 +1,9 @@
+name: phylogenetics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - mafft
+  - iqtree
+  - treetime
+  - seqkit
