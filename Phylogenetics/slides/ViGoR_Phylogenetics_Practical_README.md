@@ -90,12 +90,14 @@ Phylogenetics/
 
 - Check your current directory using the ```pwd```
 
-- Set up the environment by running the folliwing command  
+- Set up the environment by running the following command  and make the results 
+directory
 
 
 ```text
-cd Phylogenetics/
+cd ViGOR_Bioinformatics_training_materials/Phylogenetics/
 bash scripts/env_setup.sh 
+mkdir results 
 ```
 
 
@@ -104,14 +106,14 @@ The following software will be installed and will be used for the following purp
   Software              Purpose
   --------------------- -------------------------------------------
   MAFFT                 Multiple sequence alignment
-  IQ-TREE 2             Maximum-likelihood phylogenetic inference
+  IQ-TREE 3             Maximum-likelihood phylogenetic inference
   TreeTime              Time-scaled phylogenetic analysis
 
 You can check that the following command-line programs are available:
 
 ``` bash
 mafft --version
-iqtree2 --version
+iqtree3 --version
 treetime --help
 ```
 
@@ -259,7 +261,7 @@ Run:
 
 ``` bash
 iqtree2 \
-  -s results/measles_aligned.fasta \
+  -s results/measles.aligned.fasta \
   -m GTR \
   --prefix results/measles_ML
 ```
@@ -484,11 +486,6 @@ require(treedataverse)
 require(ape)
 require(phangorn)
 
-```
-
-### 9.2 Read the tree
-
-``` r
 # Assign colors to be used to generate the annotate the metdata in the tree
 cols <- c("olivedrab", "salmon", "gold3", "midnightblue", "firebrick", 
           "orange", "thistle4")
@@ -507,12 +504,9 @@ most_recent_sampling_date <- measles_metadata %>%
   arrange(desc(date)) %>%
   slice(1) %>%
   pull()
-```
 
 
-### 9.3 Plot the tree
-
-``` r
+# plot the tree
 p <- ggtree(measles_timetree, color="grey70", 
        as.Date = T, mrsd = most_recent_sampling_date) %<+% measles_metadata +
   theme_tree2() +
