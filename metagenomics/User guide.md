@@ -41,17 +41,12 @@ ls -lah
 Download the training materials from GitHub into your home directory:
 
 ```bash
-git -c http.curloptResolve="github.com:443:20.87.245.0" \
-clone --depth 1 --filter=blob:none --sparse \
-https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
+git clone https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.git
+
 ```
 Navigate into the downloaded Git directoty
 ```bash
-cd ViGOR_Bioinformatics_training_materials
-```
- Select and download the metagenomics sub-directory
-```bash
-git sparse-checkout set metagenomics
+cd ViGOR_Bioinformatics_training_materials/metagenomics
 ```
 
 This downloads only the `metagenomics` folder (and the files at the top level of the repository).
@@ -60,7 +55,6 @@ Confirm the metagenomics directory was downloaded successfully, then move into i
 
 ```bash
 ls -lah metagenomics
-cd metagenomics
 ```
 
 This is your **project folder**:
