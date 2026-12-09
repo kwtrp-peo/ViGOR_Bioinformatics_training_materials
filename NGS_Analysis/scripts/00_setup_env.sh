@@ -18,4 +18,4 @@ echo ">> Creating environment with: $CONDA"
 
 echo
 echo ">> Done. Activate it with:"
-echo "     mamba activate ebola-training or conda activate ebola-training"
+echo "     mamba activate ebola-training if using mamba or conda activate ebola-training if using conda"
