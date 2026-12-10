@@ -1,8 +1,4 @@
----
-output:
-  html_document: default
-  pdf_document: default
----
+
 # Introduction to Phylogenetics
 
 ## ViGoR Bioinformatics Training
@@ -58,7 +54,7 @@ Time-resolved phylogeny (TreeTime)
 
 ## 1. Set up your working environment
 
-### 1.1 Project directory
+### 1.1 Setting up the environment 
 
 We will begin by retrieving files present in the phylogenetics folder from the github repository
 
@@ -68,11 +64,28 @@ git clone https://github.com/kwtrp-peo/ViGOR_Bioinformatics_training_materials.g
 
 ```
 
-The measles sequence data and associated metadata has already been downloaded and readily available in the data folder. \
-We will save our subsequent output in the results folder.
+- Check your current directory using ```pwd``` command.
+
+- Change directories to the Phylogenetics folder. 
 
 
-Directory structure:
+```text
+cd ViGOR_Bioinformatics_training_materials/Phylogenetics/
+```
+
+- Set up the environment by running the following command  
+
+```text
+bash scripts/env_setup.sh 
+```
+- Make a new director `results` using the `mkdir` command. 
+
+```text
+mkdir results
+```
+
+The directory structure under phylogenetics has multiple folders and 
+looks like this. 
 
 ``` text
 Phylogenetics/
@@ -84,20 +97,6 @@ Phylogenetics/
 ├── slides/
 └── environment/
 
-```
-
-### Setting up environment 
-
-- Check your current directory using the ```pwd```
-
-- Set up the environment by running the following command  and make the results 
-directory
-
-
-```text
-cd ViGOR_Bioinformatics_training_materials/Phylogenetics/
-bash scripts/env_setup.sh 
-mkdir results 
 ```
 
 
@@ -116,8 +115,6 @@ mafft --version
 iqtree3 --version
 treetime --help
 ```
-
-
 ------------------------------------------------------------------------
 
 ## 2. Retrieve measles virus sequences
@@ -260,7 +257,7 @@ support.
 Run:
 
 ``` bash
-iqtree2 \
+iqtree3 \
   -s results/measles.aligned.fasta \
   -m GTR \
   --prefix results/measles_ML
@@ -499,7 +496,6 @@ measles_metadata <-  read_tsv("data/measles.metadata.tsv")
 
 # push the tree back based on the most recent sampling date
 most_recent_sampling_date <- measles_metadata %>%
-  filter(!strain %in% dropped_tips) %>%
   select(date) %>%
   arrange(desc(date)) %>%
   slice(1) %>%
